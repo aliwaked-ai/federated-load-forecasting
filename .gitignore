@@ -1,0 +1,4 @@
+*.zip
+__pycache__/
+quick_test.csv
+tuning_log.csv
